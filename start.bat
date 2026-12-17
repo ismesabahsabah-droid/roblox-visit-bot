@@ -1,1 +1,1 @@
-python main.py REPLACE-THIS-WITH-GAME-ID
+python main.py 138956386366688
